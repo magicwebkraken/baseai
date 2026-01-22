@@ -128173,7 +128173,7 @@ PERFORMANCE OF THIS SOFTWARE.
                                 className: "btns",
                                 children: [
                                   (0, Vw.jsxs)("a", {
-                                    href: "https://app.uniswap.org/swap?inputCurrency=eth&outputCurrency=0xcomingsoon",
+                                    href: "https://app.uniswap.org/explore/tokens/base/0xcomingsoon?inputCurrency=NATIVE",
                                     target: "_blank",
                                     rel: "noreferrer",
                                     className: "btn btn-buy",
