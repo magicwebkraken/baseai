@@ -127995,7 +127995,7 @@ PERFORMANCE OF THIS SOFTWARE.
               },
               {
                 title: "Swap for $BASEAI",
-                desc: "Search for $MEMEAI’s contract address, set the desired amount, and confirm the swap.",
+                desc: "Search for $BASEAI’s contract address, set the desired amount, and confirm the swap.",
               },
             ].map((t, r) => ({
               title: e(`htbuy.list.${r}.title`),
@@ -128221,7 +128221,7 @@ PERFORMANCE OF THIS SOFTWARE.
                           (0, Vw.jsx)("div", {
                             className: "view",
                             children: (0, Vw.jsx)("iframe", {
-                              src: "https://app.uniswap.org/explore/tokens/ethereum/0xcomingsoon?inputCurrency=NATIVE",
+                              src: "https://app.uniswap.org/explore/tokens/base/0xcomingsoon?inputCurrency=NATIVE",
                               title: "game",
                             }),
                           }),

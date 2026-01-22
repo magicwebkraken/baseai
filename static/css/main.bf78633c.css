@@ -5277,7 +5277,7 @@ iframe[style*="2147483647"] {
 }
 
 .animate-start {
-    opacity: 0;
+    opacity: 100;
     transition: opacity 1s
 }
 
