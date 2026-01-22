@@ -1,0 +1,154 @@
+{
+    "nav": [
+        "Home",
+        "Introduction",
+        "Tokenomics",
+        "Roadmap",
+        "How to Buy",
+        "FAQ"
+    ],
+    "common": {
+        "contract": "Contract Address:",
+        "contact": "Contact Us",
+        "wallet": "Wallet",
+        "account": "Account",
+        "disconnect": "Disconnect",
+        "connectWith": "Connect with",
+        "loginWith": "Login with",
+        "more": "MORE",
+        "readmore": "Read more",
+        "copy": "COPY",
+        "buy": "Buy",
+        "sell": "Sell",
+        "chart": "Chart",
+        "claim": "Claim",
+        "refund": "Refund",
+        "connectNetwork": "Connect Network To",
+        "ethereum": "BASE",
+        "amount": "Amount",
+        "balance": "Balance",
+        "countdown": [
+            "Days",
+            "Hours",
+            "Minutes",
+            "Seconds"
+        ]
+    },
+    "popup": {
+        "success": "Transaction Successful",
+        "fail": "Transaction Failed",
+        "progress": "Transaction in Progress",
+        "wating": "Waiting for confirmation",
+        "complete": "ransaction completed",
+        "networkError": "Network error",
+        "reject": "User rejected",
+        "insufficient": "Insufficient balance",
+        "error": "Error"
+    },
+    "presale": {
+        "raised": "Raised",
+        "max": "Maximum buy",
+        "min": "Minimum buy-in",
+        "or": "Or send BASE here:",
+        "tips": "Emergency withdrawal takes your contribution (with 20% penalty) out of Presale Pool"
+    },
+    "home": {
+        "countdownTitle": "Presale Countdown",
+        "countdownTitle2": "Countdown to DEX Launch",
+        "sale":{
+            "title": "MEME SALE",
+            "desc": "Buy now before it reaches the moon.",
+            "buynow":"Buy Now"
+        }
+    },
+    "game": {
+        "title": "Meme Fusion Frenzy",
+        "desc": "Merge identical memes to evolve the ultimate viral sensation!"
+    },
+    "about": {
+        "title": "Introduction",
+        "desc": "BASE AI is a groundbreaking on the ethereum blockchain, uniting meme culture with the limitless possibilities of artificial intelligence. By combining humor, creativity, and cutting-edge blockchain technology, BASE AI empowers communities to explore new horizons in digital interaction, while making blockchain fun and accessible for everyone."
+    },
+    "tokenomics": {
+        "liquidity": "Liquidity",
+        "presale": "Presale",
+        "furtherDevelopment": "Further Development",
+        "marketing": "Marketing"
+    },
+    "htbuy": {
+        "title": "How to Buy",
+        "list": [
+            {
+                "title": "Set Up a Wallet",
+                "desc": "Download and install a wallet like MetaMask or Trust Wallet. "
+            },
+            {
+                "title": "Fund Your Wallet",
+                "desc": "Add BASE (BASE) to your wallet to cover the purchase and gas fees."
+            },
+            {
+                "title": "Set Up Your Wallet",
+                "desc": "Visit a decentralized exchange (DEX) like Uniswap and connect your wallet."
+            },
+            {
+                "title": "Swap for $BASEAI",
+                "desc": "Search for $MEMEAI’s contract address, set the desired amount, and confirm the swap."
+            }
+        ]
+    },
+    "roadmap": {
+        "title": "Roadmap",
+        "subTitle": "Phase",
+        "list": [
+            {
+                "title": "Launch & Community Building",
+                "list": [
+                    "Token launch on BASE Chain",
+                    "Social media campaigns and meme competitions",
+                    "Community growth initiatives"
+                ]
+            },
+            {
+                "title": "Platform Development",
+                "list": [
+                    "Launch of AI-powered meme creation tools",
+                    "Partnerships with meme creators and influencers",
+                    "Initial listing on decentralized exchanges"
+                ]
+            },
+            {
+                "title": "Expansion & Utility",
+                "list": [
+                    "Integration of BASE AI into decentralized applications (dApps)",
+                    "Community-driven voting for new features",
+                    "Listing on major exchanges"
+                ]
+            }
+        ]
+    },
+    "faq": {
+        "title": "FAQ",
+        "list": [
+            {
+                "q": "What is BASE AI?",
+                "a": "BASE AI is a token blending meme culture with AI technology, built on the BASE Chain."
+            },
+            {
+                "q": "How can I participate in the BASE AI community?",
+                "a": "Join our social channels, participate in meme contests, and share your creativity!"
+            },
+            {
+                "q": "Where can I buy $BASEAI?",
+                "a": "You can buy $BASEAI on decentralized exchanges like Uniswap using BASE."
+            },
+            {
+                "q": "Is there a transaction tax?",
+                "a": "No, BASE AI is tax-free to encourage seamless trading."
+            },
+            {
+                "q": "What’s the future of BASE AI?",
+                "a": "BASE AI aims to become the go-to platform for AI-driven meme innovation while fostering a vibrant and engaging community."
+            }
+        ]
+    }
+}
