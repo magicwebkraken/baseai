@@ -119805,7 +119805,7 @@ PERFORMANCE OF THIS SOFTWARE.
                           className: "icons",
                           children: [
                             (0, Vw.jsx)("a", {
-                              href: "https://x.com/memeaiworld",
+                              href: "https://x.com/baseaiX",
                               target: "_blank",
                               rel: "noreferrer",
                               "aria-label": "Twitter",
@@ -119820,7 +119820,7 @@ PERFORMANCE OF THIS SOFTWARE.
                               }),
                             }),
                             (0, Vw.jsx)("a", {
-                              href: "https://t.me/memeonaiworld",
+                              href: "https://t.me/baseaichat",
                               target: "_blank",
                               rel: "noreferrer",
                               "aria-label": "Telegram",
@@ -119894,9 +119894,9 @@ PERFORMANCE OF THIS SOFTWARE.
             name: "twitter",
             icon: "twitter_2023",
             suffix: "",
-            link: "https://x.com/memeaiworld",
+            link: "https://x.com/baseaiX",
           },
-          { name: "telegram", link: "https://t.me/memeonaiworld" },
+          { name: "telegram", link: "https://t.me/baseaichat" },
         ],
         E_ = (e) => {
           let {
@@ -128221,7 +128221,7 @@ PERFORMANCE OF THIS SOFTWARE.
                           (0, Vw.jsx)("div", {
                             className: "view",
                             children: (0, Vw.jsx)("iframe", {
-                              src: "https://app.uniswap.org/explore/tokens/ethereum/0xbA5D1A3523cf1fA29ebE985c58DE1c9C9eE86fDf?inputCurrency=NATIVE",
+                              src: "https://app.uniswap.org/explore/tokens/ethereum/0xcomingsoon?inputCurrency=NATIVE",
                               title: "game",
                             }),
                           }),
