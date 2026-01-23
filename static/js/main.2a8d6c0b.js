@@ -128136,14 +128136,14 @@ PERFORMANCE OF THIS SOFTWARE.
                                       className: "val",
                                       children: Gt()()
                                         ? Qw(
-                                            "0xcomingsoon",
+                                            "0xf97817b4d489ea49c27a52d1566b17d553e2e0bf",
                                             12
                                           )
-                                        : "0xcomingsoon",
+                                        : "0xf97817b4d489ea49c27a52d1566b17d553e2e0bf",
                                     }),
                                     (0, Vw.jsx)(fv(), {
                                       onCopy: () => i(!0),
-                                      text: "0xcomingsoon",
+                                      text: "0xf97817b4d489ea49c27a52d1566b17d553e2e0bf",
                                       children: (0, Vw.jsx)("span", {
                                         className: Zw("icon-copy", {
                                           copyed: n,
@@ -128173,7 +128173,7 @@ PERFORMANCE OF THIS SOFTWARE.
                                 className: "btns",
                                 children: [
                                   (0, Vw.jsxs)("a", {
-                                    href: "https://app.uniswap.org/explore/tokens/base/0xcomingsoon?inputCurrency=NATIVE",
+                                    href: "https://app.uniswap.org/explore/tokens/base/0xf97817b4d489ea49c27a52d1566b17d553e2e0bf?inputCurrency=NATIVE",
                                     target: "_blank",
                                     rel: "noreferrer",
                                     className: "btn btn-buy",
@@ -128221,7 +128221,7 @@ PERFORMANCE OF THIS SOFTWARE.
                           (0, Vw.jsx)("div", {
                             className: "view",
                             children: (0, Vw.jsx)("iframe", {
-                              src: "https://app.uniswap.org/explore/tokens/base/0xcomingsoon?inputCurrency=NATIVE",
+                              src: "https://app.uniswap.org/explore/tokens/base/0xf97817b4d489ea49c27a52d1566b17d553e2e0bf?inputCurrency=NATIVE",
                               title: "game",
                             }),
                           }),
